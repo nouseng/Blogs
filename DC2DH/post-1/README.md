@@ -1,7 +1,7 @@
 # The model behind "Why Stockholm, Not Arizona"
 
 > **Need this calibrated or extended for your system?**
-> I run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
+> We run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
 > Contact: [contact@nouseng.co](mailto:contact@nouseng.co) | [nouseng.co](https://nouseng.co) | [LinkedIn](https://www.linkedin.com/in/senolvedat)
 
 This is the companion code for our blog post,

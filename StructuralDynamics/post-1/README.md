@@ -1,7 +1,7 @@
 # What Can Electrical Circuits Teach Us About Earthquake Engineering?
 
 > **Need this calibrated or extended for your system?**
-> I run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
+> We run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
 > Contact: [contact@nouseng.co](mailto:contact@nouseng.co) | [nouseng.co](https://nouseng.co) | [LinkedIn](https://www.linkedin.com/in/senolvedat)
 
 Why the same ten-storey steel frame sways 3.8 times more under Northridge 1994
