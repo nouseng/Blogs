@@ -1,5 +1,9 @@
 # What Can Electrical Circuits Teach Us About Earthquake Engineering?
 
+> **Need this calibrated or extended for your system?**
+> I run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
+> Contact: [contact@nouseng.co](mailto:contact@nouseng.co) | [nouseng.co](https://nouseng.co) | [LinkedIn](https://www.linkedin.com/in/senolvedat)
+
 Why the same ten-storey steel frame sways 3.8 times more under Northridge 1994
 than under Kobe 1995 despite a lower PGA, and how a series RLC circuit explains
 resonance and base isolation. Two FMI 2.0 Model Exchange FMUs, built with

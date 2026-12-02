@@ -1,5 +1,9 @@
 # Can a Lame Duck Still Walk?
 
+> **Need this calibrated or extended for your system?**
+> I run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
+> Contact: [contact@nouseng.co](mailto:contact@nouseng.co) | [nouseng.co](https://nouseng.co) | [LinkedIn](https://www.linkedin.com/in/senolvedat)
+
 A worn gear, a weak motor and an unpowered motor on the left knee, and a sweep
 of the left knee's supply voltage down to the point where the robot falls.
 

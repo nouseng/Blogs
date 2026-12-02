@@ -1,5 +1,9 @@
 # Pitch Damping and Mooring Repositioning: The Same Kind of Control?
 
+> **Need this calibrated or extended for your system?**
+> I run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
+> Contact: [contact@nouseng.co](mailto:contact@nouseng.co) | [nouseng.co](https://nouseng.co) | [LinkedIn](https://www.linkedin.com/in/senolvedat)
+
 *Vedat Senol and Ogulcan Isitman*
 
 ![Collective blade pitch, its commanded-pitch trace, and the mooring repositioning solve, animated together](figures/anim_p4_overview.gif)

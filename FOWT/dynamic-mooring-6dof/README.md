@@ -1,5 +1,9 @@
 # It Moves Now: Dynamic Mooring with a 6DOF FOWT
 
+> **Need this calibrated or extended for your system?**
+> I run fixed-scope 2-week simulation sprints (Modelica, FMU, FEA, and control) for engineering teams.
+> Contact: [contact@nouseng.co](mailto:contact@nouseng.co) | [nouseng.co](https://nouseng.co) | [LinkedIn](https://www.linkedin.com/in/senolvedat)
+
 A full 6DOF Modelica MultiBody floating turbine, exported as an FMI 2.0 co-simulation FMU and
 driven from Python under combined wind and wave loading. Each mooring line's force is computed at
 every step by either the analytical catenary or Part 1's ONNX surrogate, so the two can be
