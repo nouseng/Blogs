@@ -16,7 +16,7 @@ notes and verification figures for an eight-storey base-isolated hospital.
   sweep.
 - `fmu/`: 64-bit Model-Exchange FMUs (`HospitalFrictionPendulum.fmu`,
   `HospitalLeadRubber.fmu`, `HospitalFixedBase.fmu`).
-- `images/`: figures of the blog post and the notes.
+- `images/`: figures of the technical notes.
 - `verification/`: comparison plots of drift, acceleration and travel.
 - `data/`: model matrices, geometry, scale factors and result files. It holds no
   ground motion records.
