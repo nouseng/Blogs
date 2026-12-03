@@ -23,7 +23,7 @@ The frame takes `2 %` modal damping and the isolation modes `0.5 %`, as in ETABS
 
 ![L-plan 16-group bearing clustering and regularized damper mechanics](images/IsolationLayer.svg)
 
-Records and factors come from the `.$et` load cases (`data/load_cases.csv`). Every factor satisfies $\text{SF} = \operatorname{round}(\text{Spec Factor} \times 9{,}810,\,-1)$ (Specification EK 03, Site Class `ZC`). `_X` puts fault-parallel along $x$; `_Y` swaps.
+Records and factors come from the `.$et` load cases (`data/load_cases.csv`). Every factor satisfies $\text{SF} = \mathrm{round}(\text{Spec Factor} \times 9{,}810,\,-1)$ (Site Class `ZC`). `_X` puts fault-parallel along $x$; `_Y` swaps.
 
 | RSN | Earthquake (Year), Station | FN Pulse $T_p$ (s) | DD-1 Factor | DD-2 Factor | Duration (s) |
 | :--- | :--- | :---: | :---: | :---: | :---: |
