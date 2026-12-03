@@ -68,13 +68,14 @@ Damper $C$ is in MN·(s/m)^0.5.
   displacement and the upper bound for the maximum force on the
   superstructure, so drift follows the upper bound. §14.3.10 permits nominal
   values for floor accelerations.
-- **Factors:** for the baseline FPS design, `1.5` and `0.8` give the ETABS links
-  `FP-DBE-UB` ($\mu$ `0.0825`) and `FP_MCE-LB` ($\mu$ `0.044`). The LRB and
-  damper factors follow the baseline specification and the `VD_UB` and `VD_LB` links.
+- **Factors:** for the baseline FPS design, `1.5` and `0.8` give the upper-bound
+  ($\mu$ `0.0825`) and lower-bound ($\mu$ `0.044`) friction values. The LRB and
+  damper factors follow the baseline specification (`1.20` upper, `0.85` lower).
   The TBDY Table 14.3 defaults (`1.72`, `0.595`) apply only without test data.
 - **Combinations:** isolators and dampers take the same bound. §14.0.2 counts
   the dampers as part of the isolation system, so §14.3.6 applies to both.
-  Every ETABS model pairs `FP-*-UB` with `VD_UB` and `FP_MCE-LB` with `VD_LB`.
+  Every ETABS model pairs upper-bound bearings with upper-bound dampers and
+  lower-bound bearings with lower-bound dampers.
   Mixed bounds (UB friction with LB dampers) are not run. TBDY does not
   require them, but they are worth a run, because the damper specification
   sets its own factors (`1.20`, `0.85`).
@@ -82,14 +83,14 @@ Damper $C$ is in MN·(s/m)^0.5.
   `acceleration_upper` for comparison. These values are not used in the
   checks.
 
-The ETABS model set holds one bound for each model file. Each file pairs the FPS
-link with the damper link of the same bound:
+The ETABS model set holds one bound for each model file, pairing the isolator
+bound with the matching damper bound:
 
-| Bound | ETABS file (FPS link) |
+| Bound | ETABS model |
 | --- | --- |
-| DD-2 upper | `Superstructure` (`FP-DBE-UB`) |
-| DD-1 upper | `Foundation`, `Foundation_Vert` (`FP-MCE-UB`) |
-| DD-1 lower | `Foundation_MCE_LB` (`FP_MCE-LB`) |
+| DD-2 upper | `Superstructure` |
+| DD-1 upper | `Foundation`, `Foundation_Vert` |
+| DD-1 lower | `Foundation_MCE_LB` |
 | DD-2 nominal | none |
 
 [post]: https://www.nouseng.co/posts/hospital-isolator-sweep/
