@@ -15,7 +15,7 @@ notes and verification figures for an eight-storey base-isolated hospital.
   damper models, record list, verification and the TBDY 2018 Chapter 14
   sweep.
 - `fmu/`: 64-bit Model-Exchange FMUs (`HospitalFrictionPendulum.fmu`,
-  `HospitalFrictionPendulumModal.fmu`, `HospitalLeadRubber.fmu`, `HospitalFixedBase.fmu`).
+  `HospitalLeadRubber.fmu`, `HospitalFixedBase.fmu`).
 - `images/`: figures of the blog post and the notes.
 - `verification/`: comparison plots of drift, acceleration and travel.
 - `data/`: model matrices, geometry, scale factors and result files. It holds no

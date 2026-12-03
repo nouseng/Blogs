@@ -76,22 +76,19 @@ Comparison chain, DD-2 upper bound unless noted:
 | 3 | FPS 27-DOF joint max vs full-model joint max | floor accel. | 0.72–1.09 (0.90) |
 | 3 | LRB 27-DOF joint max vs 3D ETABS reference | storey drift | 0.88–1.03 (0.97) |
 | 3 | LRB 27-DOF joint max vs 3D ETABS reference, `Floor 1` and up | floor accel. | 0.94–1.10 (1.04) |
-| 4 | FPS Craig–Bampton 24 vs our ETABS `Superstructure` run | storey drift | 0.93–1.11 (1.04) |
-| 4 | FPS Craig–Bampton 24 vs our ETABS `Superstructure` run, DD-1 upper bound | storey drift | 0.91–1.12 (1.03) |
 
 - **FPS reference:** FPS drift is checked against our ETABS 22.6 run of the `Superstructure` model (`data/etabs_fps_drifts.json`). The full model matches it within `1.2 %` on every storey under DD-2 and `2.9 %` under DD-1.
 - **FPS acceleration:** the ETABS `Story Accelerations` export of the same run returns the ground motion on `Ground`, `Floor 1`, `Floor 6` and `Floor 7` and spikes up to `129 g` on `Basement`, so it is not a joint maximum of the isolated floors. The full model on the ETABS matrices, with the same `1,500` Ritz vectors and `0.005 s` output step as the ETABS case `ModalRitz`, is the FPS acceleration reference instead.
 - **LRB:** the full `Foundation` run matches the 3D ETABS reference drift at `0.98–1.08` and acceleration at `0.94–1.12`, including the `Ground` entrance canopy peak (`1.12 g` vs `1.19 g`).
 - **Solver (step 2):** an independent 27-DOF Python ODE integration matches the Modelica FMU within `0.2 %` on every storey, with isolation-centre travel of `173.7` vs `173.8 mm`.
 - **Travel history (blog Figure 4):** the full model runs RSN 1176 `MCE_1176_Y` with lower-bound friction (`0.044`) and dampers on the upper-bound Ritz basis (`LINK_PDELTA = False`). A rigid-body fit of the 184 bearing slips, within `18 mm`, gives the corner travel. Peaks read `0.93`, `0.98`, `1.00` and `1.00` of the 27-DOF model at Points 1 to 4. With link P-Delta ($0.5 P u$ on the `400 mm` links), the lower-bound full model diverges once bearing slips reach about `1.0 m` (RSN 1176 at `11.7 s`, RSN 5831 at `67.5 s`). The upper-bound runs, with slab travel up to `0.70 m`, stay stable. The 27-DOF model has no link P-Delta.
-- **Craig–Bampton check (step 4):** replaces the rigid floors with a modal superstructure: the rigid-body motion of the base plus `24` load-dependent Ritz vectors of the `Superstructure` $K$ and $M$. The boundary is the one of the Guyan condensation: the `Basement` object joints follow the base in $x$, $y$ and $\theta_z$, and every other DOF stays free. Fixed-base periods are `0.898`, `0.868`, `0.723 s` against `0.894`, `0.859`, `0.719 s` for the rigid floors. The modal mass is `1.2 %` above the condensed floors, because the rigid-body shapes carry the isolator-top joints in full. Drift against ETABS improves from `0.82–1.05` to `0.93–1.11` on DD-2 and from `0.82–1.10` to `0.91–1.12` on DD-1 upper bound, mainly at `Floor 6` and `Floor 7`. Base shear stays `0.154 W` and DD-1 travel moves from `988` to `998 mm`. Each run takes about `17 s` against `2.5 s`, plus joint recovery from `data/cb_shapes.npz`.
 - **Sensitivity:** halving or quartering the time step, a `16×` range of pre-sliding stiffness, or `0.5 %` frame damping moves FPS drift by at most `6 %`.
 
 ![Modelica 27-DOF FMU vs Python 27-DOF ODE on DBE_1158_X](images/ModelicaVsPython27DOF.png)
 
 *Same equations, two solvers on `DBE_1158_X`: Modelica FMU vs Python SciPy BDF base displacement and storey drifts (`0.999` to `1.002`).*
 
-The figures in `verification/` add the full model to the blog's drift and acceleration plots and the Craig–Bampton model to the FPS drift plots, for DD-2 (`DriftFPS.png`) and DD-1 upper bound (`DriftMCE.png`). They also hold the LRB parity plot (`MatchLRB.png`) and the FPS DD-2 / DD-1 drift levels against ETABS (`DriftLevels.png`).
+The figures in `verification/` add the full model to the blog's drift and acceleration plots, for DD-2 (`DriftFPS.png`) and DD-1 upper bound (`DriftMCE.png`). They also hold the LRB parity plot (`MatchLRB.png`) and the FPS DD-2 / DD-1 drift levels against ETABS (`DriftLevels.png`).
 
 ## 4. TBDY 2018 Chapter 14 Bearing Sweep
 
