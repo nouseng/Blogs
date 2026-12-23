@@ -63,6 +63,12 @@ Code, data, and figures for the posts on [nouseng.co](https://nouseng.co).
   series RLC circuit, with spectra run from FMI 2.0 FMUs in Python and checked
   against the FEMA P-695 far-field set.
   [Read the post](https://nouseng.co/posts/structural-circuits-earthquake/)
+- [`StructuralDynamics/post-3`](StructuralDynamics/post-3) — *Can Hanging
+  Ornaments Stop a Giant Christmas Tree from Falling?* A 12-tier tapered
+  Modelica shear frame on an uplift-limited rocking stand under El Centro 1940,
+  exported as an FMI FMU to test distributed ornament tuned mass dampers in
+  Python.
+  [Read the post](https://nouseng.co/posts/seismic-christmas-tree/)
 
 ## MicroDuck
 
